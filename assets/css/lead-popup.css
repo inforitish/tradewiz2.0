@@ -1,0 +1,148 @@
+/* Lead Popup Modal Styles */
+    #tw-popup-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(4px);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    #tw-popup-overlay.active {
+      display: flex;
+    }
+    #tw-popup {
+      background: #fff;
+      border-radius: 20px;
+      padding: 36px 32px 32px;
+      width: 100%;
+      max-width: 480px;
+      position: relative;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.5);
+      animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.88) translateY(20px); }
+      to   { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    #tw-popup-close {
+      position: absolute;
+      top: 14px;
+      right: 18px;
+      background: none;
+      border: none;
+      font-size: 1.3rem;
+      color: #9CA3AF;
+      cursor: pointer;
+      line-height: 1;
+      padding: 4px;
+      transition: color 0.2s;
+    }
+    #tw-popup-close:hover { color: #374151; }
+    #tw-popup-logo {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    #tw-popup-logo span {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      color: #01041A;
+    }
+    #tw-popup-logo span em {
+      font-style: normal;
+      color: #3B82F6;
+    }
+    #tw-popup h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      text-align: center;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #111827;
+      line-height: 1.4;
+      margin-bottom: 6px;
+    }
+    #tw-popup h2 span { color: #3B82F6; }
+    #tw-popup-sub {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #6B7280;
+      margin-bottom: 22px;
+    }
+    .tw-field {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1.5px solid #E5E7EB;
+      border-radius: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.95rem;
+      color: #111827;
+      background: #fff;
+      outline: none;
+      margin-bottom: 12px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .tw-field::placeholder { color: #9CA3AF; }
+    select.tw-field { cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239CA3AF' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; }
+    select.tw-field option { font-weight: 700; color: #111827; }
+    select.tw-field option[value=""] { font-weight: 400; color: #9CA3AF; }
+    .tw-field:focus {
+      border-color: #3B82F6;
+      box-shadow: 0 0 0 3px rgba(59,130,246,0.12);
+    }
+    .tw-field.error {
+      border-color: #EF4444;
+      box-shadow: 0 0 0 3px rgba(239,68,68,0.1);
+    }
+    .tw-error-msg {
+      display: none;
+      font-size: 0.75rem;
+      color: #EF4444;
+      margin-top: -8px;
+      margin-bottom: 10px;
+      padding-left: 4px;
+    }
+    .tw-error-msg.visible { display: block; }
+    #tw-popup-submit {
+      width: 100%;
+      padding: 15px;
+      background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.15s;
+      margin-top: 4px;
+    }
+    #tw-popup-submit:hover { opacity: 0.92; transform: translateY(-1px); }
+    #tw-popup-submit:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+    #tw-popup-success {
+      display: none;
+      text-align: center;
+      padding: 20px 0 8px;
+    }
+    #tw-popup-success .success-icon {
+      font-size: 2.8rem;
+      margin-bottom: 12px;
+    }
+    #tw-popup-success h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: #111827;
+      margin-bottom: 8px;
+    }
+    #tw-popup-success p {
+      font-size: 0.88rem;
+      color: #6B7280;
+    }
+    @media (max-width: 480px) {
+      #tw-popup { padding: 28px 20px 24px; }
+      #tw-popup h2 { font-size: 1.1rem; }
+    }
+
