@@ -423,73 +423,94 @@ body.still *,body.still *::before{animation-play-state:paused!important}
 @media(max-width:560px){.mk article{align-items:start}.mk ul{grid-column:1/-1;margin-left:10px}.mk h3{align-self:end}}@media(max-width:860px){.quiz{grid-template-columns:1fr}}
 </style>
 <style>
-.wt{position:relative;margin-top:36px;--dur:5.5s}
-.wt .stack{position:relative;height:clamp(420px,40vw,470px);isolation:isolate}
-.wt .gh{position:absolute;border-radius:34px;background:linear-gradient(160deg,#16306A,#081F4D);border:1px solid rgba(255,255,255,.08);z-index:-1}
-.wt .gh{background:linear-gradient(160deg,#1B3A7E,#0A2358)}.wt .g1{inset:7% 3% 7% 3%;opacity:.7}.wt .g2{inset:14% 0 14% 0;opacity:.42}
-.wt .sl{position:absolute;inset:0 7%;border-radius:34px;color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:20px;padding:46px clamp(24px,3.6vw,52px) 34px;
+#markets>.w>h2{text-align:center;font-size:clamp(40px,5.6vw,72px);font-weight:800;letter-spacing:-.04em}
+#markets>.w>.lead{text-align:center;margin-inline:auto}
+.wt{position:relative;margin-top:38px;--dur:6s;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.wt .stack{position:relative;height:clamp(470px,42vw,520px);isolation:isolate}
+.wt .gh{position:absolute;border-radius:34px;background:linear-gradient(160deg,#1B3A7E,#0A2358);z-index:-1;border:1px solid rgba(255,255,255,.08)}
+.wt .g1{inset:7% 3%;opacity:.7}.wt .g2{inset:14% 0;opacity:.42}
+.wt .sl{position:absolute;inset:0 7%;border-radius:34px;color:#fff;text-decoration:none;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center;gap:24px;padding:50px clamp(26px,3.6vw,54px) 36px;
  background:radial-gradient(70% 90% at 100% 100%,rgba(47,95,208,.55),transparent 70%),radial-gradient(60% 80% at 0 0,rgba(78,128,238,.3),transparent 70%),linear-gradient(160deg,#0E2A63,#061436);
- border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 30px 70px rgba(4,14,40,.45);
+ border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 30px 70px rgba(4,14,40,.45);cursor:pointer;
  opacity:0;transform:translateX(16%) scale(.84);filter:blur(4px);pointer-events:none;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .6s ease,filter .6s ease}
-.wt .sl.on{opacity:1;transform:none;filter:none;pointer-events:auto;z-index:2}
-.wt .sl.out{transform:translateX(-16%) scale(.84)}
-.wt .wtag{position:absolute;top:-1px;left:50%;translate:-50% 0;background:#06132f;border:1px solid rgba(255,255,255,.16);border-top:0;border-radius:0 0 16px 16px;padding:7px 18px;font:700 14px/1.2 Manrope,Inter,sans-serif;color:#DCE7FF;white-space:nowrap}
-.wt .tx h3{font-size:clamp(28px,2.8vw,38px);margin-bottom:10px}.wt .tx p{color:#DCE5F7}.wt .tx ul{margin:14px 0 18px;padding-left:20px;color:#DCE5F7;line-height:1.7}
-.wt .tx .go{color:#fff;display:block;margin-top:6px}
-.wt .sc{position:relative;height:100%;min-height:300px}
-.wt .c{position:absolute;padding:14px 16px;border-radius:18px;background:linear-gradient(150deg,rgba(28,52,108,.96),rgba(10,26,64,.96));border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 18px 40px rgba(2,8,26,.55);
- font-size:14px;line-height:1.35;opacity:0;transform:translateY(22px) scale(.9);transition:opacity .5s ease,transform .7s cubic-bezier(.2,1.35,.4,1)}
-.wt .on .c{opacity:1;transform:none}.wt .on .c2{transition-delay:.18s}.wt .on .c3{transition-delay:.3s}.wt .on .c1{transition-delay:.06s}
-.wt .c small{display:block;color:#A9C4FF;font-size:12.5px;font-weight:600;margin-bottom:4px}.wt .c b{display:block;font:800 24px/1.15 Manrope,Inter,sans-serif;letter-spacing:-.02em}.wt .c em{display:block;font-style:normal;color:#C9D6F2;margin-top:4px}
-.wt .c1{left:6%;top:12%;width:min(300px,62%)}.wt .c1.wide{width:min(330px,70%)}.wt .c2{right:2%;top:2%;width:190px;rotate:4deg}.wt .c3{right:10%;bottom:4%;width:200px;rotate:-3deg}
-.wt .c svg{display:block;width:100%;height:auto;margin:4px 0}
-.wt .on .ln{stroke-dasharray:1;stroke-dashoffset:1;animation:wtd 1.4s .3s cubic-bezier(.5,0,.3,1) forwards}@keyframes wtd{to{stroke-dashoffset:0}}
-.wt .obj{position:absolute;left:-2%;bottom:-4%;width:min(170px,34%);height:auto;filter:drop-shadow(0 18px 26px rgba(0,6,28,.55));opacity:0;transform:translateY(20px) rotate(-8deg);transition:opacity .6s .2s,transform .9s .2s cubic-bezier(.2,1.35,.4,1);z-index:2}
-.wt .on .obj{opacity:1;transform:none;animation:fl 8s ease-in-out 1s infinite alternate}
-.wt .ses{position:relative;height:72px;margin:6px 0 8px}.wt .ses span{position:absolute;left:var(--l);width:var(--w);height:18px;border-radius:9px;background:rgba(78,128,238,.55);font-size:11px;font-weight:700;padding-left:8px;line-height:18px}
-.wt .ses span:nth-child(1){top:0}.wt .ses span:nth-child(2){top:26px;background:rgba(169,196,255,.7);color:#081F4D}.wt .ses span:nth-child(3){top:52px;background:#2F5FD0}
-.wt .now{display:flex;align-items:center;gap:8px;color:#C9D6F2}.wt .now i{width:9px;height:9px;border-radius:50%;background:#5BE38B;box-shadow:0 0 10px #5BE38B}
-.wt .bar{height:8px;border-radius:5px;background:rgba(255,255,255,.14);margin-top:10px}.wt .bar i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,#4E80EE,#A9C4FF)}
-.wt .mtr{display:flex;gap:4px;margin-top:8px}.wt .mtr i{flex:1;height:8px;border-radius:4px;background:#ff8a7a}.wt .mtr i.o{background:rgba(255,255,255,.16)}
-.wt .sec{display:grid;gap:9px;margin-top:6px}.wt .sec div{display:grid;grid-template-columns:58px 1fr;align-items:center;gap:8px;font-size:12.5px;color:#C9D6F2}.wt .sec i{height:10px;border-radius:5px;background:linear-gradient(90deg,#2F5FD0,#A9C4FF);width:var(--v);transform-origin:left;transform:scaleX(0);transition:transform .9s .3s cubic-bezier(.3,1.2,.4,1)}.wt .on .sec i{transform:none}
-.wt .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px}.wt .cal i{aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.12)}.wt .cal i.on{background:#A9C4FF}
-.wt .dy{display:flex;gap:4px;margin-top:8px}.wt .dy i{flex:1;height:8px;border-radius:4px;background:#A9C4FF}.wt .dy i.o{background:rgba(255,255,255,.16)}
-.wt .dots{display:flex;justify-content:center;gap:8px;margin-top:22px}
-.wt .dots button{width:10px;height:10px;padding:0;border:0;border-radius:99px;background:rgba(8,31,77,.22);cursor:pointer;overflow:hidden;transition:width .4s cubic-bezier(.2,.8,.2,1),background .3s;position:relative;min-height:0}
-.wt .dots button[aria-selected=true]{width:42px;background:rgba(8,31,77,.18)}
+.wt .sl.on{opacity:1;transform:translateX(var(--dx,0px)) rotate(calc(var(--dx,0px)/60));filter:none;pointer-events:auto;z-index:2}
+.wt.drag .sl.on{transition:none}
+.wt .sl.out{transform:translateX(-16%) scale(.84)}.wt .sl.out.r{transform:translateX(16%) scale(.84)}
+.wt .sl:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.wt .wtag{position:absolute;top:-1px;left:50%;translate:-50% 0;background:#06132f;border:1px solid rgba(255,255,255,.16);border-top:0;border-radius:0 0 16px 16px;padding:7px 20px;font:700 14px/1.2 Manrope,Inter,sans-serif;color:#DCE7FF}
+.wt .tx h3{font-size:clamp(34px,3.4vw,48px);letter-spacing:-.04em;margin-bottom:10px}.wt .tx p{color:#DCE5F7}.wt .tx ul{margin:14px 0 22px;padding-left:20px;color:#DCE5F7;line-height:1.75}
+.wt .open{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:99px;background:#fff;color:#081F4D;font:700 16px/1 Manrope,Inter,sans-serif;transition:gap .3s cubic-bezier(.2,1.35,.4,1)}
+.wt .sl:hover .open{gap:16px}
+.wt .sc{position:relative;height:100%;min-height:380px}
+.wt .wc{position:absolute;background:#fff;color:#0B1B3F;border-radius:26px;box-shadow:0 26px 60px rgba(2,8,26,.55);padding:20px 22px;opacity:0;transform:translateY(26px) scale(.94);transition:opacity .5s,transform .8s cubic-bezier(.2,1.35,.4,1)}
+.wt .on .wc{opacity:1;transform:none}.wt .on .wses{transition-delay:.25s}
+.wt .ideas{left:0;top:2%;width:min(350px,57%);animation:wf 7s ease-in-out infinite alternate}
+.wt .wses{right:0;bottom:-2%;width:min(290px,46%);animation:wf 8s -3s ease-in-out infinite alternate}
+@keyframes wf{from{translate:0 -6px}to{translate:0 8px}}
+.wt .cap{display:block;font:700 11.5px/1.2 Manrope,Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8C96A8;margin-bottom:8px}
+.wt .badge{position:absolute;top:-12px;right:18px;background:#2F5FD0;color:#fff;font:800 12px/1 Manrope,Inter,sans-serif;padding:7px 12px;border-radius:99px;box-shadow:0 6px 16px rgba(47,95,208,.5)}
+.wt .ideas ul{list-style:none;margin:0;padding:0}
+.wt .ideas li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #EEF1F6;opacity:0;transform:translateX(-14px);transition:opacity .4s,transform .6s cubic-bezier(.2,1.35,.4,1)}
+.wt .ideas li:first-child{border-top:0}
+.wt .on .ideas li{opacity:1;transform:none;transition-delay:calc(.35s + var(--i)*.22s)}
+.wt .ideas li>span:first-of-type{flex:1;min-width:0}.wt .ideas b{display:block;font:800 16px/1.2 Manrope,Inter,sans-serif}.wt .ideas small{color:#8C96A8;font-size:12.5px}
+.wt .rv{text-align:right}.wt .rv b{font-size:17px;font-variant-numeric:tabular-nums}.wt .rv em{font-style:normal}
+.wt .cg{color:#1E9E52}.wt .cb{color:#2F5FD0}.wt .co{color:#E8891A}
+.wt .on .rv b{animation:glow 2.4s 1.4s ease-in-out infinite alternate}@keyframes glow{to{text-shadow:0 0 14px currentColor}}
+.wt .dt{width:10px;height:10px;border-radius:50%;flex:none;background:currentColor;box-shadow:0 0 0 4px color-mix(in srgb,currentColor 18%,transparent)}
+.wt .dt.cg{color:#3CCB72}.wt .dt.cb{color:#4E80EE}.wt .dt.co{color:#F0A030}
+.wt .edu{margin:10px 0 0;padding:9px 12px;border-radius:12px;background:#EEF3FD;border:1px solid #D7E2F8;color:#5A6680;font-size:12px;line-height:1.4}
+.wt .wsh{background:linear-gradient(150deg,#22457F,#1A3566);color:#fff;border-radius:18px;padding:14px 16px;margin-bottom:10px}
+.wt .wsh small{display:flex;align-items:center;gap:8px;font:700 11.5px/1.2 Manrope,Inter,sans-serif;letter-spacing:.08em;color:#C9D6F2}
+.wt .rec{width:8px;height:8px;border-radius:50%;background:#FF5A4E;animation:rec 1s ease-in-out infinite alternate}@keyframes rec{to{opacity:.25}}
+.wt .wsh b{display:block;font:800 17px/1.25 Manrope,Inter,sans-serif;margin:6px 0 2px}.wt .wsh span{font-size:12.5px;color:#C9D6F2}
+.wt .wpb{height:5px;border-radius:3px;background:rgba(255,255,255,.2);margin-top:10px;overflow:hidden}.wt .wpb i{display:block;height:100%;width:0;background:#fff;border-radius:3px}
+.wt .on .wpb i{animation:pb 6s .4s linear forwards}@keyframes pb{from{width:12%}to{width:78%}}
+.wt .wsm{display:flex;justify-content:space-between;font-size:13px;color:#5A6680;margin-bottom:10px}.wt .wsm em{font-style:normal;font-variant-numeric:tabular-nums}.wt .star{color:#E8A317;font-weight:700}
+.wt .wses p{margin:0;padding:7px 0;border-top:1px solid #EEF1F6;font-size:13px;color:#33405A}
+.wt .obj{position:absolute;right:-3%;top:-6%;width:min(150px,26%);height:auto;filter:drop-shadow(0 18px 26px rgba(0,6,28,.55));opacity:0;transform:translateY(20px) rotate(-8deg);transition:opacity .6s .3s,transform .9s .3s cubic-bezier(.2,1.35,.4,1);z-index:3}
+.wt .on .obj{opacity:1;transform:none;animation:fl 8s 1s ease-in-out infinite alternate}
+.wt .dots{display:flex;justify-content:center;gap:8px;margin-top:24px}
+.wt .dots button{position:relative;width:10px;height:10px;min-height:0;padding:0;border:0;border-radius:99px;background:rgba(8,31,77,.22);cursor:pointer;overflow:hidden;transition:width .4s cubic-bezier(.2,.8,.2,1)}
+.wt .dots button[aria-selected=true]{width:44px;background:rgba(8,31,77,.16)}
 .wt .dots button i{position:absolute;inset:0;border-radius:inherit;background:#2F5FD0;transform:scaleX(0);transform-origin:left}
-.wt .dots button[aria-selected=true] i{animation:wtp var(--dur) linear forwards}.wt.hold .dots button[aria-selected=true] i,body.still .wt .dots button i{animation-play-state:paused}
+.wt .dots button[aria-selected=true] i{animation:wtp var(--dur) linear forwards}
+.wt.hold .dots button i,.wt.drag .dots button i,body.still .wt .dots button i{animation-play-state:paused}
 @keyframes wtp{to{transform:scaleX(1)}}
-.wt .dots button::before{content:"";position:absolute;inset:-17px -6px}
 .wt .note{text-align:center;margin-top:10px}
-@media(max-width:860px){.wt .sc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;min-height:0;height:auto}.wt .c{position:relative;inset:auto;rotate:0deg;width:auto!important}.wt .c1{grid-column:1/-1}.wt .obj{display:none}.wt .stack{height:auto;min-height:0}.wt .sl{position:relative;inset:auto;margin:0 4%;grid-template-columns:minmax(0,1fr);padding:44px 22px 24px;display:none}.wt .sl.on{display:grid}.wt .sc{order:-1}.wt .g1{inset:4% 0}.wt .g2{display:none}}
-@media(max-width:480px){.wt .c2{width:160px}.wt .c3{width:170px}.wt .c b{font-size:20px}}
-@media (prefers-reduced-motion:reduce){.wt .sl,.wt .c,.wt .obj{transition:none!important}.wt .dots button i{animation:none!important;transform:scaleX(1)}}
+.wt .arr{position:absolute;top:50%;translate:0 -50%;z-index:5;width:48px;height:48px;min-height:0;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(8,31,77,.75);color:#fff;font-size:20px;cursor:pointer;backdrop-filter:blur(8px)}
+.wt .arr.p{left:1%}.wt .arr.n{right:1%}
+@media(max-width:960px){.wt .stack{height:auto}.wt .sl{position:relative;inset:auto;margin:0 3%;display:none;grid-template-columns:minmax(0,1fr);align-content:start;padding:46px 22px 26px}.wt .sl.on{display:grid}
+ .wt .sc{order:-1;min-height:0;height:330px}.wt .arr{display:none}.wt .ideas{left:0;top:0;width:80%}.wt .wses{width:60%;bottom:-6px}.wt .g2{display:none}.wt .g1{inset:4% 0}}
+@media(max-width:520px){.wt .sc{height:300px}.wt .ideas{width:100%;padding:16px}.wt .wses,.wt .obj{display:none}.wt .ideas li{padding:8px 0}.wt .tx h3{font-size:34px}}
+@media (prefers-reduced-motion:reduce){.wt .sl,.wt .wc,.wt .obj,.wt .ideas li{transition:none!important}.wt *{animation:none!important}.wt .dots button i{transform:scaleX(1)}.wt .wpb i{width:60%}}
 </style>
-<section id="markets"><div class="w"><h2>We trade</h2><p class="lead" style="margin-top:14px">Three markets, a club for each one, and swing trading across them.</p>
+<section id="markets"><div class="w"><h2>We trade</h2><p class="lead" style="margin-top:14px">Three markets, with a club for each one.</p>
 <div class="wt" id="wt" aria-roledescription="carousel" aria-label="Markets we trade"><div class="stack"><div class="gh g2" aria-hidden="true"></div><div class="gh g1" aria-hidden="true"></div>
-<article class="sl sl-fx" id="wt-fx" role="tabpanel" aria-labelledby="wtt-fx">
+<a class="sl" id="wt-fx" href="/forex-trading-community" aria-label="Best Forex Trading Community in India" role="tabpanel" aria-labelledby="wtt-fx" draggable="false">
 <span class="wtag">Forex</span>
-<div class="tx"><h3>Forex</h3><p>Major and minor pairs, read in Indian time.</p><ul><li>London and New York hours in IST</li><li>Pips and lot size</li></ul><a class="go" href="/forex-trading-community">Best Forex Trading Community in India</a></div>
-<div class="sc" aria-hidden="true"><img class="obj" src="/media/forex.webp" alt="" width="400" height="320" loading="lazy"><div class="c c1"><small>Sessions in IST</small><div class="ses"><span style="--l:0;--w:38%">Tokyo</span><span style="--l:28%;--w:40%">London</span><span style="--l:52%;--w:44%">New York</span></div><div class="now"><i></i>Overlap = busiest hours</div></div>
-<div class="c c2"><small>EUR/USD · 1 standard lot</small><b>1 pip = $10</b><div class="bar"><i style="width:72%"></i></div></div>
-<div class="c c3"><small>Risk per trade</small><b>1%</b><em>Lot size follows the stop</em></div></div></article><article class="sl sl-cr" id="wt-cr" role="tabpanel" aria-labelledby="wtt-cr" aria-hidden="true">
+<div class="tx"><h3>Forex</h3><p>Major and minor pairs, read in Indian time.</p><ul><li>London and New York hours in IST</li><li>Pips and lot size</li></ul><span class="open">Open the Forex club<i aria-hidden="true">→</i></span></div>
+<div class="sc" aria-hidden="true">
+<img class="obj" src="/media/forex.webp" alt="" width="400" height="320" loading="lazy" draggable="false">
+<div class="wc ideas"><span class="badge">LIVE</span><small class="cap">Trade ideas · updated daily</small><ul><li style="--i:0"><i class="dt cg"></i><span><b>EUR/USD</b><small>Forex · BUY</small></span><span class="rv"><b class="cg">+<em class="cu" data-v="145" data-d="0">0</em> pips</b><small>SL 1.0820</small></span></li><li style="--i:1"><i class="dt cb"></i><span><b>GBP/JPY</b><small>Forex · SELL</small></span><span class="rv"><b class="cb">+<em class="cu" data-v="210" data-d="0">0</em> pips</b><small>SL 194.50</small></span></li><li style="--i:2"><i class="dt co"></i><span><b>XAU/USD</b><small>Forex · BUY</small></span><span class="rv"><b class="co">+<em class="cu" data-v="320" data-d="0">0</em> pts</b><small>SL 2,285</small></span></li></ul><p class="edu">⚠ Sample ideas for learning. Not investment advice.</p></div>
+<div class="wc wses"><div class="wsh"><small><i class="rec"></i>LIVE SESSION</small><b>NFP trading masterclass</b><span>Forex · live in IST</span><div class="wpb"><i></i></div></div><div class="wsm"><span>👁 <em class="cu" data-v="1240" data-d="0">0</em> watching</span><span class="star">★ 4.9</span></div><small class="cap">Upcoming sessions</small><p>📅 London open review · Mon 1:30 PM</p><p>📅 CPI event trading · Wed 6 PM</p></div>
+</div></a><a class="sl" id="wt-cr" href="/crypto-trading-community" aria-label="Best Crypto Trading Community in India" role="tabpanel" aria-labelledby="wtt-cr" draggable="false">
 <span class="wtag">Crypto</span>
-<div class="tx"><h3>Crypto</h3><p>Bitcoin, Ethereum and the cycles around them.</p><ul><li>Market cycles</li><li>Sizing for big swings</li></ul><a class="go" href="/crypto-trading-community">Best Crypto Trading Community in India</a></div>
-<div class="sc" aria-hidden="true"><img class="obj" src="/media/crypto.webp" alt="" width="400" height="320" loading="lazy"><div class="c c1 wide"><small>Bitcoin cycle</small><svg viewBox="0 0 260 90" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E80EE" stop-opacity=".55"/><stop offset="1" stop-color="#4E80EE" stop-opacity="0"/></linearGradient></defs><path d="M0 70 C30 66 40 40 70 46 S110 84 140 62 S185 10 215 18 S245 40 260 30 V90 H0Z" fill="url(#cg)"/><path class="ln" pathLength="1" d="M0 70 C30 66 40 40 70 46 S110 84 140 62 S185 10 215 18 S245 40 260 30" fill="none" stroke="#A9C4FF" stroke-width="2.5"/><circle cx="140" cy="62" r="4" fill="#fff"/></svg><em>Halving · then the next run</em></div>
-<div class="c c2"><small>Volatility</small><b>High</b><div class="mtr"><i></i><i></i><i></i><i></i><i class="o"></i></div></div>
-<div class="c c3"><small>Position size</small><b>Smaller</b><em>Wider stop, same risk</em></div></div></article><article class="sl sl-st" id="wt-st" role="tabpanel" aria-labelledby="wtt-st" aria-hidden="true">
+<div class="tx"><h3>Crypto</h3><p>Bitcoin, Ethereum and the cycles around them.</p><ul><li>Market cycles</li><li>Sizing for big swings</li></ul><span class="open">Open the Crypto club<i aria-hidden="true">→</i></span></div>
+<div class="sc" aria-hidden="true">
+<img class="obj" src="/media/crypto.webp" alt="" width="400" height="320" loading="lazy" draggable="false">
+<div class="wc ideas"><span class="badge">LIVE</span><small class="cap">Trade ideas · updated daily</small><ul><li style="--i:0"><i class="dt cb"></i><span><b>BTC/USDT</b><small>Crypto · LONG</small></span><span class="rv"><b class="cb">+<em class="cu" data-v="8.4" data-d="1">0</em>%</b><small>SL 61,200</small></span></li><li style="--i:1"><i class="dt cg"></i><span><b>ETH/USDT</b><small>Crypto · LONG</small></span><span class="rv"><b class="cg">+<em class="cu" data-v="6.1" data-d="1">0</em>%</b><small>SL 2,940</small></span></li><li style="--i:2"><i class="dt co"></i><span><b>SOL/USDT</b><small>Crypto · SHORT</small></span><span class="rv"><b class="co">+<em class="cu" data-v="4.7" data-d="1">0</em>%</b><small>SL 152.0</small></span></li></ul><p class="edu">⚠ Sample ideas for learning. Not investment advice.</p></div>
+<div class="wc wses"><div class="wsh"><small><i class="rec"></i>LIVE SESSION</small><b>Bitcoin cycle review</b><span>Crypto · live on Zoom</span><div class="wpb"><i></i></div></div><div class="wsm"><span>👁 <em class="cu" data-v="860" data-d="0">0</em> watching</span><span class="star">★ 4.9</span></div><small class="cap">Upcoming sessions</small><p>📅 Weekly crypto outlook · Sun 8 PM</p><p>📅 Altcoin risk check · Thu 9 PM</p></div>
+</div></a><a class="sl" id="wt-st" href="/stock-trading-community" aria-label="Best Stocks Trading Community in India" role="tabpanel" aria-labelledby="wtt-st" draggable="false">
 <span class="wtag">Stocks</span>
-<div class="tx"><h3>Stocks</h3><p>Nifty 50, sectors and Indian companies.</p><ul><li>How money moves between sectors</li><li>Swing trading basics</li></ul><a class="go" href="/stock-trading-community">Best Stocks Trading Community in India</a></div>
-<div class="sc" aria-hidden="true"><img class="obj" src="/media/stocks.webp" alt="" width="400" height="320" loading="lazy"><div class="c c1 wide"><small>Nifty 50 · sectors</small><div class="sec"><div><span>Banks</span><i style="--v:82%"></i></div><div><span>IT</span><i style="--v:58%"></i></div><div><span>Auto</span><i style="--v:70%"></i></div><div><span>Pharma</span><i style="--v:44%"></i></div></div></div>
-<div class="c c2"><small>Money is moving</small><b>Banks ↗</b><em>Sector rotation</em></div>
-<div class="c c3"><small>This month</small><b>Results season</b><div class="cal"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i></div></div></div></article><article class="sl sl-sw" id="wt-sw" role="tabpanel" aria-labelledby="wtt-sw" aria-hidden="true">
-<span class="wtag">Swing trading</span>
-<div class="tx"><h3>Swing trading</h3><p>Hold for days, not minutes. Plan the trade before you take it.</p><ul><li>Entry, stop and target set first</li><li>Weekly and daily charts</li></ul><a class="go" href="/swing-trading-india">Best Swing Trading Community in India</a></div>
-<div class="sc" aria-hidden="true"><div class="c c1 wide"><small>A typical swing</small><svg viewBox="0 0 260 90" aria-hidden="true"><path d="M0 64 L40 58 L70 66 L105 44 L140 50 L180 26 L215 32 L260 14" fill="none" stroke="#A9C4FF" stroke-width="2.5" class="ln" pathLength="1"/><line x1="0" x2="260" y1="72" y2="72" stroke="#ff8a7a" stroke-dasharray="4 5"/><line x1="0" x2="260" y1="16" y2="16" stroke="#5BE38B" stroke-dasharray="4 5"/><circle cx="70" cy="66" r="4.5" fill="#fff"/></svg><em>Entry · stop below · target above</em></div>
-<div class="c c2"><small>Holding time</small><b>2 to 10 days</b><div class="dy"><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i></div></div>
-<div class="c c3"><small>Reward to risk</small><b>2 : 1</b><em>Or skip the trade</em></div></div></article>
-</div><div class="dots" role="tablist" aria-label="Choose a market"><button type="button" role="tab" id="wtt-fx" aria-controls="wt-fx" aria-selected="true" aria-label="Forex"><i></i></button><button type="button" role="tab" id="wtt-cr" aria-controls="wt-cr" aria-selected="false" aria-label="Crypto"><i></i></button><button type="button" role="tab" id="wtt-st" aria-controls="wt-st" aria-selected="false" aria-label="Stocks"><i></i></button><button type="button" role="tab" id="wtt-sw" aria-controls="wt-sw" aria-selected="false" aria-label="Swing trading"><i></i></button></div><p class="fine note">Illustrations, not live prices.</p></div> <div class="quiz g"><div><h3>Which one should you learn first?</h3><p>Four quick questions. Nothing is saved.</p></div><div id="qz" aria-live="polite"></div></div>
+<div class="tx"><h3>Stocks</h3><p>Nifty 50, sectors and Indian companies.</p><ul><li>How money moves between sectors</li><li>Swing trading basics</li></ul><span class="open">Open the Stocks club<i aria-hidden="true">→</i></span></div>
+<div class="sc" aria-hidden="true">
+<img class="obj" src="/media/stocks.webp" alt="" width="400" height="320" loading="lazy" draggable="false">
+<div class="wc ideas"><span class="badge">LIVE</span><small class="cap">Trade ideas · updated daily</small><ul><li style="--i:0"><i class="dt cg"></i><span><b>RELIANCE</b><small>Stocks · SWING</small></span><span class="rv"><b class="cg">+₹<em class="cu" data-v="38" data-d="0">0</em></b><small>SL ₹2,780</small></span></li><li style="--i:1"><i class="dt cb"></i><span><b>HDFCBANK</b><small>Stocks · SWING</small></span><span class="rv"><b class="cb">+₹<em class="cu" data-v="52" data-d="0">0</em></b><small>SL ₹1,612</small></span></li><li style="--i:2"><i class="dt co"></i><span><b>TCS</b><small>Stocks · SWING</small></span><span class="rv"><b class="co">+₹<em class="cu" data-v="71" data-d="0">0</em></b><small>SL ₹3,905</small></span></li></ul><p class="edu">⚠ Sample ideas for learning. Not investment advice.</p></div>
+<div class="wc wses"><div class="wsh"><small><i class="rec"></i>LIVE SESSION</small><b>Market open analysis</b><span>Stocks · Nifty 50</span><div class="wpb"><i></i></div></div><div class="wsm"><span>👁 <em class="cu" data-v="970" data-d="0">0</em> watching</span><span class="star">★ 4.9</span></div><small class="cap">Upcoming sessions</small><p>📅 Pre-market plan · Mon 9 AM</p><p>📅 Results season picks · Thu 7 PM</p></div>
+</div></a>
+<button type="button" class="arr p" aria-label="Previous market">←</button><button type="button" class="arr n" aria-label="Next market">→</button>
+</div><div class="dots" role="tablist" aria-label="Choose a market"><button type="button" role="tab" id="wtt-fx" aria-controls="wt-fx" aria-selected="true" aria-label="Forex"><i></i></button><button type="button" role="tab" id="wtt-cr" aria-controls="wt-cr" aria-selected="false" aria-label="Crypto"><i></i></button><button type="button" role="tab" id="wtt-st" aria-controls="wt-st" aria-selected="false" aria-label="Stocks"><i></i></button></div><p class="fine note">Sample ideas and sessions to show what members see. Not live prices.</p></div> <div class="quiz g"><div><h3>Which one should you learn first?</h3><p>Four quick questions. Nothing is saved.</p></div><div id="qz" aria-live="polite"></div></div>
 </div></section></div>
 
 <style>
@@ -794,18 +815,34 @@ q('.lv article').forEach(c=>c.addEventListener('pointerenter',e=>{if(e.pointerTy
 <script src="/assets/js/lead-popup.js" defer></script>
 <script>{
 const W=document.getElementById('wt');
-if(W){const sl=[...W.querySelectorAll('.sl')],tb=[...W.querySelectorAll('[role=tab]')];let i=0,t=null,see=false;
-const calm=matchMedia('(prefers-reduced-motion:reduce)'),D=5500;
-const show=n=>{const p=i;i=(n+sl.length)%sl.length;sl.forEach((s,k)=>{s.classList.toggle('on',k===i);s.classList.toggle('out',k===p&&k!==i);s.setAttribute('aria-hidden',k===i?'false':'true');s.inert=k!==i});
+if(W){const sl=[...W.querySelectorAll('.sl')],tb=[...W.querySelectorAll('[role=tab]')],D=6000;let i=0,t=null,see=false;
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+const fmt=(v,d)=>d?v.toFixed(1):Math.round(v).toLocaleString('en-IN');
+const count=s=>s.querySelectorAll('.cu').forEach((e,k)=>{const v=+e.dataset.v,d=+e.dataset.d;if(calm.matches){e.textContent=fmt(v,d);return}
+ const t0=performance.now()+450+k*180;e.textContent=fmt(0,d);const f=n=>{const p=Math.max(0,Math.min(1,(n-t0)/1200));e.textContent=fmt(v*(1-(1-p)**3),d);if(p<1&&s.classList.contains('on'))requestAnimationFrame(f)};requestAnimationFrame(f)});
+const show=(n,dir=1)=>{const p=i;i=(n+sl.length)%sl.length;
+ sl.forEach((s,k)=>{const on=k===i;s.classList.toggle('on',on);s.classList.toggle('out',k===p&&!on);s.classList.toggle('r',k===p&&!on&&dir<0);s.setAttribute('aria-hidden',!on);s.tabIndex=on?0:-1;s.style.removeProperty('--dx')});
  tb.forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1;const x=b.querySelector('i');x.style.animation='none';x.offsetWidth;x.style.animation=''});
- setTimeout(()=>sl.forEach((s,k)=>{if(k!==i)s.classList.remove('out')}),850)};
+ count(sl[i]);setTimeout(()=>sl.forEach((s,k)=>{if(k!==i)s.classList.remove('out','r')}),850)};
 const stop=()=>{clearInterval(t);t=null};
 const run=()=>{stop();if(calm.matches||document.body.classList.contains('still')||!see||W.classList.contains('hold'))return;t=setInterval(()=>show(i+1),D)};
-tb.forEach((b,k)=>{b.onclick=()=>{show(k);run()};b.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(i+(e.key==='ArrowRight'?1:-1));tb[i].focus();run()}}});
-W.onpointerenter=e=>{if(e.pointerType==='mouse'){W.classList.add('hold');stop()}};W.onpointerleave=()=>{W.classList.remove('hold');run()};
+tb.forEach((b,k)=>{b.onclick=()=>{show(k,k<i?-1:1);run()};b.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const d=e.key==='ArrowRight'?1:-1;show(i+d,d);tb[i].focus();run()}}});
+W.querySelector('.arr.p').onclick=()=>{show(i-1,-1);run()};W.querySelector('.arr.n').onclick=()=>{show(i+1);run()};
+/* drag or swipe: the card follows the pointer, a short flick changes card, a tap opens the page */
+let x0=null,y0=0,dx=0,moved=false,pid=null;
+W.addEventListener('pointerdown',e=>{if(e.button||e.target.closest('button'))return;x0=e.clientX;y0=e.clientY;dx=0;moved=false;pid=e.pointerId});
+W.addEventListener('pointermove',e=>{if(x0===null||e.pointerId!==pid)return;dx=e.clientX-x0;
+ if(!moved&&Math.abs(dx)>8&&Math.abs(dx)>Math.abs(e.clientY-y0)){moved=true;W.classList.add('drag');stop();try{W.setPointerCapture(pid)}catch(_){}}
+ if(moved)sl[i].style.setProperty('--dx',dx+'px')});
+const end=()=>{if(x0===null)return;W.classList.remove('drag');
+ if(moved&&Math.abs(dx)>60)show(i+(dx<0?1:-1),dx<0?1:-1);else sl[i].style.removeProperty('--dx');
+ x0=null;setTimeout(()=>{moved=false},0);run()};
+W.addEventListener('pointerup',end);W.addEventListener('pointercancel',end);
+W.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation()}},true);
+W.addEventListener('dragstart',e=>e.preventDefault());
+W.onpointerenter=e=>{if(e.pointerType==='mouse'){W.classList.add('hold');stop()}};W.onpointerleave=e=>{if(e.pointerType==='mouse'){W.classList.remove('hold');run()}};
 W.addEventListener('focusin',()=>{W.classList.add('hold');stop()});W.addEventListener('focusout',e=>{if(!W.contains(e.relatedTarget)){W.classList.remove('hold');run()}});
-let x0=null;W.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});W.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(i+(dx<0?1:-1));run()}x0=null});
-new IntersectionObserver(es=>{see=es[0].isIntersecting;run()},{threshold:.35}).observe(W);
+new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!see)count(sl[i]);see=v;run()},{threshold:.35}).observe(W);
 new MutationObserver(run).observe(document.body,{attributes:true,attributeFilter:['class']});
 show(0)}
 }</script>
