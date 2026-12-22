@@ -183,6 +183,15 @@ body.still *,body.still *::before{animation-play-state:paused!important}
 @media (hover: hover) and (pointer: fine){#connect .hv:hover::after{opacity: 1;}}
 
 </style>
+<meta property="og:site_name" content="TradeWiz">
+<meta property="og:image" content="https://www.tradewiz.in/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@tradewiz_in">
+<meta name="twitter:title" content="Legal Disclaimer — TradeWiz Educational Community">
+<meta name="twitter:description" content="Official legal disclaimer for TradeWiz. TradeWiz is an educational trading community and is not registered with SEBI as an investment advisor.">
+<meta name="twitter:image" content="https://www.tradewiz.in/og-image.png">
 </head>
 <body>
 
@@ -316,5 +325,14 @@ addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const c=e.t
 q('.lv article').forEach(c=>c.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!calmer.matches&&!document.body.classList.contains('still'))c.querySelector('svg').getAnimations({subtree:true}).forEach(a=>{if(a.animationName)a.currentTime=0})}));
 }</script>
 
+<script id="tw-ga-events">/* GA4: count the clicks that matter (WhatsApp, Telegram, checkout, brokers, Myfxbook, main buttons) */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a||typeof gtag!=='function')return;
+var h=a.href||'',t=(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,60),ev=null,p={link_url:h,link_text:t,page_path:location.pathname,transport_type:'beacon'};
+if(/wa\.me\//.test(h))ev='whatsapp_click';else if(/t\.me\//.test(h))ev='telegram_click';
+else if(/superprofile\.bio/.test(h)){ev='begin_checkout';p.club={'68fcb21716e1e20013453d97':'stocks','68fbbaf6d3b21800139d923b':'forex','68fcb06ad3b2180013ad5fc0':'crypto'}[h.split('/').pop()]||'';}
+else if(/pipaffiliates\.com|vigco\.co/.test(h)){ev='broker_click';p.broker=/vigco/.test(h)?'vantage':'xm';}
+else if(/myfxbook\.com/.test(h))ev='myfxbook_click';
+else if(/^(start free|become a member|join the club|see plans|join community)/i.test(t))ev='cta_click';
+if(ev)gtag('event',ev,p);},true);</script>
 </body>
 </html>
