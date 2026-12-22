@@ -374,6 +374,42 @@ body.still *,body.still *::before{animation-play-state:paused!important}
 }
 @media (min-width:861px) and (max-width:900px){.nav .hdr-cta{margin-left:auto}}
 
+/* v24: Myfxbook verified medium widget in the algo section */
+#algo .wd2{display:none}
+@media (min-width:861px){
+ #algo .abox .wd{display:flex!important;align-items:center;justify-content:center;padding:18px!important;background:#fff!important;border-radius:22px!important;min-height:100%}
+ #algo .abox .wd img{width:240px;height:auto;border-radius:6px;background:#fff}
+ #algo .abox .ab{display:grid!important;grid-template-columns:minmax(0,1fr) 300px!important;gap:26px!important;align-items:stretch!important}
+}
+@media (max-width:860px){
+ #algo .wd2{display:block;width:fit-content;margin:16px auto 4px;padding:12px;border-radius:22px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.25);text-decoration:none}
+ #algo .wd2 img{display:block;width:220px;height:auto;border-radius:6px}
+ #algo .wd2 .nwt{display:none}
+ #algo .wd2.nw img{display:none}
+ #algo .wd2.nw .nwt{display:block;padding:14px 18px;color:#081F4D;font:700 15px/1.3 Inter,sans-serif}
+}
+
+/* v26: Myfxbook economic calendar + news on the homepage */
+#events h2 span{color:var(--sky)}
+#events .evg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px;margin-top:30px;align-items:stretch}
+#events .evb{display:flex;flex-direction:column;border-radius:28px;background:#fff;color:#081F4D;padding:18px 18px 14px;box-shadow:0 22px 50px rgba(0,0,0,.28)}
+#events .evt{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:2px 6px 12px;border-bottom:1px solid rgba(8,31,77,.1)}
+#events .evt b{font:800 19px/1.2 Manrope,Inter,sans-serif}
+#events .evt small{font-size:13px;color:#5A6780}
+#events .evf{position:relative;flex:1;margin-top:10px;border-radius:14px;overflow:hidden;background:#F3F6FC}
+#events .evph{position:absolute;inset:0;display:grid;place-items:center;color:#8592AA;font:600 14px/1.3 Inter,sans-serif;text-align:center;padding:20px}
+#events iframe{position:relative;display:block;width:100%;height:520px;border:0;background:transparent}
+#events .evcr{margin-top:10px;text-align:center;font:13px/1.4 Roboto,Inter,sans-serif;color:#666}
+#events .evcr a{color:#666;text-decoration:none}
+@media (max-width:1000px){#events .evg{grid-template-columns:1fr}}
+@media (max-width:860px){
+ #events .evg{gap:16px;margin-top:20px}
+ #events .evb{border-radius:24px;padding:14px 12px 12px}
+ #events .evt{flex-direction:column;gap:2px;align-items:flex-start}
+ #events .evc iframe{height:440px}
+ #events .evn iframe{height:400px}
+}
+
 .aa{display:block;height:0;overflow:hidden}
 </style>
 </head>
@@ -604,7 +640,7 @@ body.still .w9-root *{animation-play-state:paused!important}
 @media(max-width:960px){.cm{grid-template-columns:1fr}}@media(max-width:560px){#log{height:372px}#ask{min-height:100px;align-content:flex-start}.rooms button{flex-direction:column;gap:0;font-size:15px}.rooms img{width:42px}}
 </style>
 <span id="power-club" class="aa" aria-hidden="true"></span><section id="club"><div class="w cm"><div><h2>India’s most powerful trading &amp; investing club</h2><ul class="why"><li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 5 5 9-11"/></svg><span>Meet <b>40,000+ traders and investors</b> across the country</span></li><li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 5 5 9-11"/></svg><span>Trade ideas talked through <b>as a group</b>, not alone</span></li><li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 5 5 9-11"/></svg><span>Learn from people with <b>years in the market</b></span></li><li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 5 5 9-11"/></svg><span>Join <b>live voice and video</b> sessions</span></li><li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 5 5 9-11"/></svg><span>Come to <b>meetups and workshops</b> across India</span></li></ul><a class="btn p" href="#plans">Join the club</a></div>
-<div class="win g" id="win"><div class="rooms" id="rooms" role="group" aria-label="Choose a club"><button data-r="0" aria-pressed="true"><img src="/media/forex.webp" alt="" width="400" height="320">Forex</button><button data-r="1" aria-pressed="false"><img src="/media/crypto.webp" alt="" width="400" height="320">Crypto</button><button data-r="2" aria-pressed="false"><img src="/media/stocks.webp" alt="" width="400" height="320">Stocks</button></div><div class="chat tgw"><div class="tgshot"><img data-r="0" src="/media/forex-tg.webp" width="526" height="1000" alt="TradeWiz Forex Club Telegram channel with USDCHF and GBPJPY trade updates" loading="lazy"><img data-r="1" src="/media/crypto-tg.webp" width="526" height="1000" alt="TradeWiz Crypto Club Telegram channel with BTCUSD trade updates" loading="lazy" hidden><img data-r="2" src="/media/stocks-tg.webp" width="526" height="1000" alt="TradeWiz Stocks Club Telegram channel with morning updates and today’s data releases" loading="lazy" hidden></div><div class="tgcta"><div class="fxo" data-r="0"><p class="fxh">Open <b>FREE</b> forex account</p><a class="fxb" href="#" target="_blank" rel="noopener">Get Premium Group Access<span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div><p class="fine" data-r="1" hidden>Real posts from our Telegram channel. Learning only, not advice.</p><p class="fine" data-r="2" hidden>Real posts from our Telegram channel. Learning only, not advice.</p></div></div></div></div></section>
+<div class="win g" id="win"><div class="rooms" id="rooms" role="group" aria-label="Choose a club"><button data-r="0" aria-pressed="true"><img src="/media/forex.webp" alt="" width="400" height="320">Forex</button><button data-r="1" aria-pressed="false"><img src="/media/crypto.webp" alt="" width="400" height="320">Crypto</button><button data-r="2" aria-pressed="false"><img src="/media/stocks.webp" alt="" width="400" height="320">Stocks</button></div><div class="chat tgw"><div class="tgshot"><img data-r="0" src="/media/forex-tg.webp" width="526" height="1000" alt="TradeWiz Forex Club Telegram channel with USDCHF and GBPJPY trade updates" loading="lazy"><img data-r="1" src="/media/crypto-tg.webp" width="526" height="1000" alt="TradeWiz Crypto Club Telegram channel with BTCUSD trade updates" loading="lazy" hidden><img data-r="2" src="/media/stocks-tg.webp" width="526" height="1000" alt="TradeWiz Stocks Club Telegram channel with morning updates and today’s data releases" loading="lazy" hidden></div><div class="tgcta"><div class="fxo" data-r="0"><p class="fxh">Open <b>FREE</b> forex account</p><a class="fxb" href="https://clicks.pipaffiliates.com/c?c=1372938&amp;l=en&amp;p=1" target="_blank" rel="sponsored noopener">Get Premium Group Access<span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div><p class="fine" data-r="1" hidden>Real posts from our Telegram channel. Learning only, not advice.</p><p class="fine" data-r="2" hidden>Real posts from our Telegram channel. Learning only, not advice.</p></div></div></div></div></section>
 
 <style>
 .ls{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;margin-top:34px;align-items:stretch}.scr{padding:12px;display:flex;flex-direction:column}.scr>div:first-child{flex:1;border-radius:20px;background:radial-gradient(70% 90% at 95% 100%,#2F5FD0,transparent 70%),radial-gradient(60% 80% at 0 0,#2A4F9F,transparent 70%),#081F4D;display:grid;align-items:center}.scr svg.sc{display:block;width:100%;height:auto}.scr svg[hidden]{display:none}
@@ -667,9 +703,21 @@ body.still .w9-root *{animation-play-state:paused!important}
 
 <h2 class="lvh">Our algo, <span>live and public.</span></h2>
 <p class="lead" style="margin-top:16px">The TradeWiz algo trades a real-money account on MetaTrader 5. Every trade is tracked by Myfxbook, so you can check the record yourself.</p>
-<div class="abox"><p class="vf"><i aria-hidden="true"></i>Live on Myfxbook · figures as of 22 Dec 2026</p><div class="ab"><div class="at"><div class="g"><span>Gain</span><b class="b">+652.37%</b><small>Myfxbook’s time-weighted gain</small></div><div class="g"><span>Max drawdown</span><b class="b">11.29%</b><small>Biggest drop from a high</small></div><div class="g"><span>Profit factor</span><b class="b">4.75</b><small>Money won for each 1 lost</small></div><div class="g"><span>Win rate</span><b class="b">57%</b><small>Of 261 closed trades</small></div><div class="g"><span>Pips</span><b class="b">32,888</b><small>Net, all trades</small></div><div class="g"><span>Withdrawn</span><b class="b">$4,388.72</b><small>Against $1,455.80 deposited</small></div></div><a class="wd g" href="https://www.myfxbook.com/members/TradeWiz_India/tradewiz/12377044/phnAAsZ5DiIiBiA2g4TA" rel="noopener" target="_blank" aria-label="Open the TradeWiz account on Myfxbook"><img src="https://widgets.myfxbook.com/widgets/12377044/large.jpg" alt="Live Myfxbook widget for the TradeWiz algo account" width="460" height="300" loading="lazy" onerror="this.closest('.wd').classList.add('nw')"><span class="nwt">Open the live account on Myfxbook</span></a></div>
+<div class="abox"><p class="vf"><i aria-hidden="true"></i>Live on Myfxbook · figures as of 22 Dec 2026</p><div class="ab"><div class="at"><div class="g"><span>Gain</span><b class="b">+652.37%</b><small>Myfxbook’s time-weighted gain</small></div><div class="g"><span>Max drawdown</span><b class="b">11.29%</b><small>Biggest drop from a high</small></div><div class="g"><span>Profit factor</span><b class="b">4.75</b><small>Money won for each 1 lost</small></div><div class="g"><span>Win rate</span><b class="b">57%</b><small>Of 261 closed trades</small></div><div class="g"><span>Pips</span><b class="b">32,888</b><small>Net, all trades</small></div><div class="g"><span>Withdrawn</span><b class="b">$4,388.72</b><small>Against $1,455.80 deposited</small></div></div><a class="wd g" href="https://www.myfxbook.com/members/TradeWiz_India/tradewiz/12377044/phnAAsZ5DiIiBiA2g4TA" rel="noopener" target="_blank" aria-label="Open the TradeWiz account on Myfxbook"><img src="https://widgets.myfxbook.com/widgets/12377044/medium.jpg" alt="Myfxbook verified widget for the TradeWiz algo account: gain, drawdown, daily and monthly growth" width="180" height="244" loading="lazy" onerror="this.closest('.wd,.wd2').classList.add('nw')"><span class="nwt">Open the live account on Myfxbook</span></a></div>
 <div class="ask2"><a class="btn p" href="https://www.myfxbook.com/members/TradeWiz_India/tradewiz/12377044/phnAAsZ5DiIiBiA2g4TA" rel="noopener" target="_blank">See the full record on Myfxbook</a><a class="btn" href="/algo-trading">How the algo works</a></div></div>
-<p class="fine" style="margin-top:16px">Past results from one account over a short time. They do not promise future returns. Trading can lose you money.</p>
+<a class="wd2" href="https://www.myfxbook.com/members/TradeWiz_India/tradewiz/12377044/phnAAsZ5DiIiBiA2g4TA" rel="noopener" target="_blank" aria-label="Open the verified TradeWiz account on Myfxbook"><img src="https://widgets.myfxbook.com/widgets/12377044/medium.jpg" alt="Myfxbook verified widget for the TradeWiz algo account: gain, drawdown, daily and monthly growth" width="180" height="244" loading="lazy" onerror="this.closest('.wd,.wd2').classList.add('nw')"><span class="nwt">Open the live account on Myfxbook</span></a><p class="fine" style="margin-top:16px">Past results from one account over a short time. They do not promise future returns. Trading can lose you money.</p>
+</div></section>
+<section id="events" aria-labelledby="ev-h"><div class="w">
+<h2 id="ev-h">Market events <span>and news</span></h2>
+<p class="lead">Upcoming economic releases for the major currencies, and the latest market headlines. Updated live by Myfxbook.</p>
+<div class="evg">
+ <div class="evb evc"><div class="evt"><b>Economic calendar</b><small>High and medium impact</small></div>
+  <div class="evf"><span class="evph">Live economic calendar loads here</span><iframe src="https://widget.mfbcdn.net/widget/calendar.html?lang=en&amp;impacts=2,3&amp;symbols=AUD,CAD,CHF,CNY,EUR,GBP,JPY,NZD,USD" title="Economic calendar by Myfxbook" loading="lazy"></iframe></div>
+  <div class="evcr"><a href="https://www.myfxbook.com/forex-economic-calendar?utm_source=widget13&amp;utm_medium=link&amp;utm_campaign=copyright" title="Economic Calendar" class="myfxbookLink" target="_blank" rel="noopener"><b>Economic Calendar</b></a> by Myfxbook.com</div></div>
+ <div class="evb evn"><div class="evt"><b>Top market news</b><small>Forex, stocks, crypto, commodities</small></div>
+  <div class="evf"><span class="evph">Live market news loads here</span><iframe src="https://widget.mfbcdn.net/widget/news.html" title="Market news by Myfxbook" loading="lazy"></iframe></div>
+  <div class="evcr">Forex News by Myfxbook.com</div></div>
+</div>
 </div></section>
 <div class="lt">
 <style>
