@@ -94,7 +94,7 @@
 
         // One last step: the lead sends us the same details on WhatsApp, from their own number.
         // A lead that arrives by email AND on WhatsApp is a verified, priority lead.
-        const waText = 'Hi TradeWiz! I just signed up on tradewiz.in and I\'m interested in joining the ' + payload.market + ' Club.\n\n' +
+        const waText = 'Hi TradeWiz, I\'m interested in joining the ' + payload.market + ' Club and would like a quick call to know more.\n\n' +
           'Name: ' + payload.name + '\nPhone: ' + payload.phone + '\nEmail: ' + payload.email;
         const waUrl = 'https://wa.me/917011957726?text=' + encodeURIComponent(waText);
         successBox.innerHTML =
