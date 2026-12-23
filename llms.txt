@@ -20,6 +20,7 @@
 - [Partner Brokers](https://www.tradewiz.in/brokers): The brokers TradeWiz works with, and how members get Premium Group access.
 - [Education Hub](https://www.tradewiz.in/education): Learning tracks for forex, stocks, gold and crypto.
 - [Free Trading Calculators](https://www.tradewiz.in/calculator): Position size, risk/reward, profit and loss, brokerage, SIP, compound returns, pip value and margin, in rupees.
+- [Stock Average Calculator](https://www.tradewiz.in/stock-average-calculator): Free tool for your average share price, total shares and amount invested in rupees, plus how many shares bring your average to a target.
 - [Forex Mentorship](https://www.tradewiz.in/forex-mentorship): A structured forex roadmap for beginners.
 - [Gold Trading Setups](https://www.tradewiz.in/gold-trading-setups): Gold (XAU/USD) and the drivers behind it.
 - [About TradeWiz](https://www.tradewiz.in/about): Who runs TradeWiz and how members are counted.

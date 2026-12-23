@@ -23,6 +23,7 @@ Profiles: Instagram https://www.instagram.com/tradewiz.iin/ · LinkedIn https://
 - Partner Brokers: https://www.tradewiz.in/brokers
 - Education Hub: https://www.tradewiz.in/education
 - Free Trading Calculators: https://www.tradewiz.in/calculator
+- Stock Average Calculator: https://www.tradewiz.in/stock-average-calculator (average share price in rupees across several buys, and shares needed to reach a target average)
 - Forex Mentorship: https://www.tradewiz.in/forex-mentorship
 - Gold Trading Setups: https://www.tradewiz.in/gold-trading-setups
 - About: https://www.tradewiz.in/about
