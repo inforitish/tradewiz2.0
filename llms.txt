@@ -21,6 +21,7 @@
 - [Education Hub](https://www.tradewiz.in/education): Learning tracks for forex, stocks, gold and crypto.
 - [Free Trading Calculators](https://www.tradewiz.in/calculator): Position size, risk/reward, profit and loss, brokerage, SIP, compound returns, pip value and margin, in rupees.
 - [Stock Average Calculator](https://www.tradewiz.in/stock-average-calculator): Free tool for your average share price, total shares and amount invested in rupees, plus how many shares bring your average to a target.
+- [Forex Lot Size Calculator](https://www.tradewiz.in/forex-lot-size-calculator): Free tool that turns account balance, risk % and stop loss in pips into a lot size, units and loss in rupees, for EUR/USD, GBP/USD, USD/JPY, gold and more, with Indian exchange contract equivalents.
 - [Forex Mentorship](https://www.tradewiz.in/forex-mentorship): A structured forex roadmap for beginners.
 - [Gold Trading Setups](https://www.tradewiz.in/gold-trading-setups): Gold (XAU/USD) and the drivers behind it.
 - [About TradeWiz](https://www.tradewiz.in/about): Who runs TradeWiz and how members are counted.
