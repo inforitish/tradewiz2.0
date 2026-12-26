@@ -24,6 +24,7 @@
 - [Forex Mentorship](https://www.tradewiz.in/forex-mentorship): A structured forex roadmap for beginners.
 - [Gold Trading Setups](https://www.tradewiz.in/gold-trading-setups): Gold (XAU/USD) and the drivers behind it.
 - [About TradeWiz](https://www.tradewiz.in/about): Who runs TradeWiz and how members are counted.
+- [Best trading communities in India](https://www.tradewiz.in/best-trading-community-india): An honest comparison of TradingQnA, Traderji, ValuePickr, Reddit, Babypips, Meetup and TradeWiz: who runs each, what it covers, what it costs and who it suits.
 
 ## Questions and answers
 - **What is TradeWiz?** TradeWiz is an Indian trading education community based in Noida, with 40,000+ members learning forex, stocks and crypto. It is not the Tradewiz trading bot on Solana.
